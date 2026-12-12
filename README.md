@@ -25,7 +25,7 @@ A battery-powered desk thermometer and hygrometer built around an Arduino Nano, 
 
 ## Project files
 
-- [Arduino sketch](Firmware/temp_hum_monitor/temp_hum_monitor.ino)
+- [Arduino sketch](Firmware/temp_hum_monitor.ino)
 - [Case body STL](CAD/case_body.stl), [lid STL](CAD/case_lid.stl), and [lid print project](CAD/case_lid.3mf)
 - [Editable Blender scene with lid travel](CAD/monitor-assembly.blend) and [render script](CAD/render.py)
 - [Original photographs](Photos) and [captioned figures](Figures)
