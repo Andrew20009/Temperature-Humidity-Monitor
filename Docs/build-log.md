@@ -4,31 +4,31 @@ These five photos show different views of an assembled prototype. The sequence b
 
 ## 1. Divide the enclosure
 
-![Rocker switch, display height and internal divider](../figures/01-enclosure-annotated.jpg)
+![Rocker switch, display height and internal divider](../Figures/01-enclosure-annotated.jpg)
 
 The printed divider gives the battery and electronics separate spaces. The rocker is accessible through the outer wall. The open-top view also shows why the display height matters: the final screen position depends on both the electronics stack and the lid window.
 
 ## 2. Fit the controller to the perfboard
 
-![USB connector, reset button and perfboard](../figures/02-controller-annotated.jpg)
+![USB connector, reset button and perfboard](../Figures/02-controller-annotated.jpg)
 
 The close-up shows a narrow controller on two rows of headers. The green perfboard carries the assembly, and the USB connector faces outward. The builder specifies a Nano for the final design. An earlier parts note calls the pictured board Uno-style; its narrow shape and two parallel pin rows appear Nano-style. The board variant remains unconfirmed.
 
 ## 3. Connect the screen above the controller
 
-![Screen, four labeled connections and wire ends](../figures/03-display-annotated.jpg)
+![Screen, four labeled connections and wire ends](../Figures/03-display-annotated.jpg)
 
 The OLED breakout labels the four connections directly on the board. SDA and SCL carry the display data and clock. VCC and GND supply power. The close-up records the position of the exposed conductor ends under the display. The lid-fit test should check this space with the wires in their assembled positions.
 
 ## 4. Route power through the switch
 
-![Battery snap, soldered joint and switch housing](../figures/05-switch-annotated.jpg)
+![Battery snap, soldered joint and switch housing](../Figures/05-switch-annotated.jpg)
 
-The red lead can be followed from the snap connector to a rocker terminal. The builder’s wiring description supplies the rest of the route to VIN and ground. This distinction matters because the close-up shows only part of the circuit.
+The red lead can be followed from the snap connector to a rocker terminal. The builder's wiring description supplies the rest of the route to VIN and ground. This distinction matters because the close-up shows only part of the circuit.
 
 ## 5. Mount the sensor in room air
 
-![Exterior DHT11 module and its connector](../figures/04-sensor-annotated.jpg)
+![Exterior DHT11 module and its connector](../Figures/04-sensor-annotated.jpg)
 
 The vented sensor sits on the outer wall, and its three-wire connector is accessible from the side. External placement exposes the sensor to the air around the case. A comparison against a nearby reference instrument would establish how the assembled monitor actually reads.
 
