@@ -2,7 +2,7 @@
 
 A battery-powered desk thermometer and hygrometer built around an Arduino Nano, a DHT11 sensor, and a 0.96-inch OLED. The design puts the sensor outside the printed enclosure, the display in the lid, and the battery beside the controller.
 
-![Physical prototype with its lid off](Photos/01-enclosure.jpg) 
+![Physical prototype with its lid off](https://raw.githubusercontent.com/Andrew20009/Temperature-Humidity-Monitor/main/Photos/01-enclosure.jpg)
 
 *Physical prototype.* The front rocker is installed, and the display rises above the case rim. This angle captures the main packaging question: can the lid seat while the display aligns with its window and the wires clear the edge?
 
